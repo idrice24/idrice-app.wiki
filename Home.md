@@ -14,4 +14,12 @@ Real World Projects
 --------                                   |---
 How to **reject a pull request** if tests are failed github actions| On  Setting> Branch [Here](https://stackoverflow.com/questions/58654530/how-to-reject-a-pull-request-if-tests-are-failed-github-actions#:~:text=The%20best%20way%20to%20%22reject,selecting%20your%20workflow%20as%20required.)
 A| B
+## Some note on database 
+ I may use Firebase to create and manage my database
+this is because :
+- Firebase offer free storage space and easy access and management.
+- Firebase is feature rich for futuristic app development. ...
+- Google Analytics for Firebase is a completely free solution with unconstrained reporting on many aspects. ...
+- Crash reporting to fix Bugs.
+
  
