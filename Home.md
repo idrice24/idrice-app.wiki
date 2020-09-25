@@ -2,6 +2,7 @@
 1. [Real World Projects](#real-world-projects)
 1. [Github note](#github-note)
 1. [Some note on Firebase database](#some-note-on-Firebase-database)
+1. [Note CodeQL](#note-codedl)
 
 
 # Real World Projects
@@ -28,4 +29,5 @@ this is because :
 - Google Analytics for Firebase is a completely free solution with unconstrained reporting on many aspects. ...
 - Crash reporting to fix Bugs.
 
- ## for other info [see](https://github.com/idrice24/idrice/wiki/Explanation-on-github-Functionality)
+ ## Note on CodeQL
+1. for other info [see](https://github.com/idrice24/idrice/wiki/Explanation-on-github-Functionality)
