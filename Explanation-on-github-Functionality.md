@@ -7,3 +7,6 @@
 - the click on commit 
 - add your file in the docs folder by doing docs/issue_template
 - add your file in the ..github by writing (.github/issue_template.md)
+
+## CodeQL
+ - it is a software program thatv analyses your code on github to check for security vulnerabilities and 
