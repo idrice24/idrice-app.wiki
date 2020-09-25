@@ -22,4 +22,4 @@ this is because :
 - Google Analytics for Firebase is a completely free solution with unconstrained reporting on many aspects. ...
 - Crash reporting to fix Bugs.
 
- 
+ ## for other info [see](https://github.com/idrice24/idrice/wiki/Explanation-on-github-Functionality)
