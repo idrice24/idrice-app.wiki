@@ -1,4 +1,10 @@
-Real World Projects
+# Table of contents
+1. [Real World Projects](#real-world-projects)
+1. [Github note](#github-note)
+1. [Some note on Firebase database](#some-note-on-Firebase-database)
+
+
+# Real World Projects
 |Project                                   | Description|
 --------                                   |---
 [starter](https://github.com/ganatan/angular-example-starter)| Show how to init project using angular 10 +
@@ -8,13 +14,13 @@ Real World Projects
 [ Contact page](https://www.paypal.com/de/smarthelp/contact-us) Inspiration | Paypal shows his contact us page using  Angular
 
 # Question to answer
-## Github
+## Github note
 
 |Question| Proposal answer|
 --------                                   |---
 How to **reject a pull request** if tests are failed github actions| On  Setting> Branch [Here](https://stackoverflow.com/questions/58654530/how-to-reject-a-pull-request-if-tests-are-failed-github-actions#:~:text=The%20best%20way%20to%20%22reject,selecting%20your%20workflow%20as%20required.)
 A| B
-## Some note on database 
+## Some note on Firebase database 
  I may use Firebase to create and manage my database
 this is because :
 - Firebase offer free storage space and easy access and management.
