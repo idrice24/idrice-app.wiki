@@ -31,3 +31,4 @@ this is because :
 
  ## Note on CodeQL
 1. for other info [see](https://github.com/idrice24/idrice/wiki/Explanation-on-github-Functionality)
+1. [Learning CodeQL](#https://help.semmle.com/QL/learn-ql/java/ql-for-java.html) - Shows how to use codeQL when analyzing Java code 
