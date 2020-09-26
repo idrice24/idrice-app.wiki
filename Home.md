@@ -20,6 +20,7 @@
 |Question| Proposal answer|
 --------                                   |---
 How to **reject a pull request** if tests are failed github actions| On  Setting> Branch [Here](https://stackoverflow.com/questions/58654530/how-to-reject-a-pull-request-if-tests-are-failed-github-actions#:~:text=The%20best%20way%20to%20%22reject,selecting%20your%20workflow%20as%20required.)
+How to delete **your own** remotes/origin/{branch}?| git remote prune origin
 A| B
 ## Some note on Firebase database 
  I may use Firebase to create and manage my database
